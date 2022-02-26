@@ -58,4 +58,4 @@
 
 * _**서버 동작 확인**_ 도중 오류가 발생하면 Django 소스에 문제가 있음을 의미<br/>(다른 단계에서 오류가 발생하면 **서버 담당자**에게 개인적으로 연락해 주기 바람)
 
-* 두 명 이상이 프로젝트를 수정한다면 충돌이 발생하므로 **Slack** 또는 **Trello**에 작업 진행 상황을 알려줄 것
+* 두 명 이상이 프로젝트를 수정한다면 충돌이 발생하므로 [![Slack Badge](https://img.shields.io/badge/Slack-4a154b.svg?style=flat-square&logo=Slack&logoColor=white&link=https://w1627955690-ob9739492.slack.com/ssb/redirect)](https://w1627955690-ob9739492.slack.com/ssb/redirect) 또는 [![Trello Badge](https://img.shields.io/badge/Trello-0052cc?style=flat-square&logo=Trello&logoColor=white&link=https://trello.com/b/mrg8i2EQ/roadmap/)](https://trello.com/b/mrg8i2EQ/roadmap/)에 작업 진행 상황을 알려줄 것
