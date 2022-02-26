@@ -50,4 +50,4 @@
   `python manage.py runsslserver 8001 --certificate kodeal.crt --key kodeal.key`
 
 * 기존의 8000 포트는 서버 연결이 제대로 되지 않을 수 있으므로 8001 등 다른 포트로 연결한다.
-* Chrome, Whale 등 브라우저 접속 시 **generate_204 오류**가 발생할 수 있으므로 [generate_204 화면으로 리다이렉션 될 경우](https://tisiphone.tistory.com/282)를 참고하면 좋을 것 같다.
+* Chrome, Whale 등 브라우저 접속 시 [generate_204 화면으로 리다이렉션되는 경우](https://tisiphone.tistory.com/282)가 있으므로 주의
