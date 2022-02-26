@@ -80,7 +80,7 @@
 > http: error: SSLError: HTTPSConnectionPool(host='52.231.75.227', port=8001): Max retries exceeded with url: /common/signup/auth/email/comp/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self signed certificate (_ssl.c:1129)'))) while doing a POST request to URL: https://52.231.75.227:8001/common/signup/auth/email/comp/
 > ```
 >
-> 우리 프로젝트는 CA에서 생성한 인증서가 아니라 **openssl 명령어를 사용하여 직접 생성한** 인증서를 사용한다.
+> 우리 프로젝트는 CA에서 생성한 인증서가 아니라 **openssl 명령어를 사용하여 직접 생성한** 인증서를 사용한다.<br/>
 > 이에 대한 내용은 이전에 정리한 [HTTPS(SSL) 적용](https://github.com/kodeal/backEnd/wiki/HTTPS(SSL)-%EC%A0%81%EC%9A%A9)을 참고하면 좋을 것 같다.
 >
 > 시스템에서는 이 인증서를 **공식적으로 신뢰하지 않아** 발생하는 문제로 보인다.
