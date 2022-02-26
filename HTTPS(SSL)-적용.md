@@ -64,9 +64,9 @@
 
 - 예를 들어 **이메일 인증번호 전송**을 위해 가상환경에서 다음의 코드를 입력했다고 하자.
 
-  '''
+  ```
   http post https://52.231.75.227:8001/common/signup/auth/email/comp/ email=yeseong31@naver.com
-  '''
+  ```
 
 - 위의 코드를 실행하면 다음과 같이 **ERROR 문구**가 출력된다.
 
