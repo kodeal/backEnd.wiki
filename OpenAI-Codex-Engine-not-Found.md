@@ -19,7 +19,6 @@
 
   <img width="1280" alt="image" src="https://user-images.githubusercontent.com/66625672/155885359-1bfcc3be-df50-4ff6-8f1b-69798cacd469.png">
 
-* 엔진 이름을 기존에 사용하던 `code-davinchi-001`에서 `text-davinchi-001`로 바꾸고 `response` 내의 속성 값들을 **실수에서 정수로 변경**한 결과,<br/>
-이전과 같이 질문에 대한 답변을 Django Project 내부로 정상적으로 가져올 수 있었다. 
+* 엔진 이름을 기존에 사용하던 `code-davinchi-001`에서 `text-davinchi-001`로 바꾸고 `response` 내의 속성 값들을 **실수에서 정수로 변경**한 결과, 이전과 같이 질문에 대한 답변을 Django Project 내부로 정상적으로 가져올 수 있었다. 
 
 
