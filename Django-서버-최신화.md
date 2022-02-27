@@ -39,10 +39,15 @@
 * 소스 및 패키지 업데이트까지 모두 완료되었다면 서버의 동작을 테스트한다.
 * 테스트를 종료할 때에는 `Ctrl + C`를 누르면 된다.
 * [HTTPS 적용](https://github.com/kodeal/backEnd/wiki/HTTPS(SSL)-%EC%A0%81%EC%9A%A9) 이후 서버 실행 명령어가 달라진 점에 유의할 것
-
-  ```
-  python3 manage.py runsslserver 0.0.0.0:8001 --certificate kodeal.crt --key kodeal.key
-  ```
+> 기존
+> ```
+> python3 manage.py runserver 0.0.0.0:8000
+> ```
+> 
+> 변경
+> ```
+> python3 manage.py runsslserver 0.0.0.0:8001 --certificate kodeal.crt --key kodeal.key
+> ```
 
 ### 7. 백그라운드 실행
 * 위의 명령어가 **백그라운드에서 동작**할 수 있도록 다음의 명령어를 입력한다.
